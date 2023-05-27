@@ -11,7 +11,7 @@ Our application can be used by only airline companies' employees such as pilots,
 ***
 
 ## **Our team**
-Group name: The Last Code Benders
+### Group name: The Last Code Benders
 * Emine Noor
 * Ege Ateş
 * Yiğit Ali Doğan
