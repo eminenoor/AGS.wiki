@@ -1,4 +1,4 @@
-30 January - 5 February        Group Formation 
+1. 30 January - 5 February        Group Formation 
 6 February - 12 February       Project Topic research/ selection
 20 February - 26 February      Finalization on the project topic 
 27 February - 5 March          Literature overview and brainstorming on the project 
@@ -8,7 +8,7 @@
 10 April - 16 April            Midterm Week 
 17 April - 23 April            Group size decreased, new plans had to be implemented + UI discussion finalizations 
 24 April - 30 April            UI presentation
-1 May - 7 May                  Deciding which systems to implement, use 
+1 May - 7 May                  Deciding which systems to implement, and started on the ones we had to learn x
 8 May - 14 May                 Finalizing the SQL and deciding the main classes 
 15 May - 21 May                Detailed design report done, implementation on the way + started / finished implementing the databases 
 ++ started working on web scraping searching for a suitable weather API with either Java or Python 
